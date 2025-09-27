@@ -152,7 +152,7 @@ AGENT_CONFIG = {
     },
     "cline": {
         "name": "Cline",
-        "folder": ".cline/",
+        "folder": ".clinerules/",
         "install_url": "https://cline.bot/",
         "requires_cli": False,
     }
